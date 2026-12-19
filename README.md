@@ -84,6 +84,7 @@
 | [0069-sqrtx](https://github.com/as5297145-cloud/Dsa-java/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/as5297145-cloud/Dsa-java/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -145,6 +146,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/as5297145-cloud/Dsa-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/as5297145-cloud/Dsa-java/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0410-split-array-largest-sum) |
+| [0509-fibonacci-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0509-fibonacci-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Greedy
 |  |
@@ -212,8 +214,13 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/as5297145-cloud/Dsa-java/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0509-fibonacci-number) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/as5297145-cloud/Dsa-java/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
