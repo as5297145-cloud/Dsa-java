@@ -3,7 +3,6 @@ class Solution {
         int n = board.length;
         int c =-1;
         int r = -1;
-        boolean empty=true;
         for(int i = 0;i<n;i++){
            for(int j=0;j<n;j++){
             if(board[i][j]=='.'){
