@@ -90,6 +90,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/as5297145-cloud/Dsa-java/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/as5297145-cloud/Dsa-java/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/as5297145-cloud/Dsa-java/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
@@ -226,6 +227,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/as5297145-cloud/Dsa-java/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/as5297145-cloud/Dsa-java/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/as5297145-cloud/Dsa-java/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0509-fibonacci-number) |
