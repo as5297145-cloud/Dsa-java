@@ -21,6 +21,7 @@
 | [0051-n-queens](https://github.com/as5297145-cloud/Dsa-java/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/as5297145-cloud/Dsa-java/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/as5297145-cloud/Dsa-java/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0090-subsets-ii) |
@@ -181,6 +182,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/as5297145-cloud/Dsa-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/as5297145-cloud/Dsa-java/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0345-reverse-vowels-of-a-string) |
@@ -251,12 +253,14 @@
 | [0052-n-queens-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/as5297145-cloud/Dsa-java/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/as5297145-cloud/Dsa-java/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0090-subsets-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/as5297145-cloud/Dsa-java/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 ## Algorithm X
 |  |
 | ------- |
@@ -267,4 +271,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
