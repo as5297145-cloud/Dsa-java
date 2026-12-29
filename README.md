@@ -49,6 +49,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/as5297145-cloud/Dsa-java/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/as5297145-cloud/Dsa-java/tree/master/1004-max-consecutive-ones-iii) |
+| [1219-path-with-maximum-gold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1219-path-with-maximum-gold) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/as5297145-cloud/Dsa-java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -255,12 +256,14 @@
 | [0078-subsets](https://github.com/as5297145-cloud/Dsa-java/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0090-subsets-ii) |
+| [1219-path-with-maximum-gold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1219-path-with-maximum-gold) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/as5297145-cloud/Dsa-java/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
+| [1219-path-with-maximum-gold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1219-path-with-maximum-gold) |
 ## Algorithm X
 |  |
 | ------- |
