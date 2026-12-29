@@ -12,7 +12,6 @@ class Solution {
     }
     public int helper(int[][] grid,int r,int c,boolean[][] v ){
         if(c>=grid[0].length || r>=grid.length || c<0 || r<0 || grid[r][c]==0 || v[r][c]){
-            v[r][c]=true;
             return 0;
         }
         int up = 0;
