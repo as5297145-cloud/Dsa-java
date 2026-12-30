@@ -31,6 +31,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/as5297145-cloud/Dsa-java/tree/master/0283-move-zeroes) |
@@ -92,6 +93,7 @@
 | [0036-valid-sudoku](https://github.com/as5297145-cloud/Dsa-java/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/as5297145-cloud/Dsa-java/tree/master/0041-first-missing-positive) |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/as5297145-cloud/Dsa-java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -130,6 +132,7 @@
 | [0015-3sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/as5297145-cloud/Dsa-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/as5297145-cloud/Dsa-java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -245,6 +248,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/as5297145-cloud/Dsa-java/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/as5297145-cloud/Dsa-java/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/as5297145-cloud/Dsa-java/tree/master/0191-number-of-1-bits) |
 ## Recursion
@@ -302,4 +306,12 @@
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
