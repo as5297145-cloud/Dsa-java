@@ -36,6 +36,7 @@
 | [0287-find-the-duplicate-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/as5297145-cloud/Dsa-java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -73,6 +74,7 @@
 | [0287-find-the-duplicate-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/as5297145-cloud/Dsa-java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0704-binary-search) |
@@ -128,6 +130,7 @@
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/as5297145-cloud/Dsa-java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/as5297145-cloud/Dsa-java/tree/master/0645-set-mismatch) |
 | [0881-boats-to-save-people](https://github.com/as5297145-cloud/Dsa-java/tree/master/0881-boats-to-save-people) |
@@ -273,6 +276,7 @@
 | [0036-valid-sudoku](https://github.com/as5297145-cloud/Dsa-java/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1219-path-with-maximum-gold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1219-path-with-maximum-gold) |
 ## Algorithm X
 |  |
@@ -288,4 +292,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/as5297145-cloud/Dsa-java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
