@@ -19,6 +19,7 @@
 | [0042-trapping-rain-water](https://github.com/as5297145-cloud/Dsa-java/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/as5297145-cloud/Dsa-java/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/as5297145-cloud/Dsa-java/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/as5297145-cloud/Dsa-java/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/as5297145-cloud/Dsa-java/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/as5297145-cloud/Dsa-java/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
@@ -174,6 +175,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/as5297145-cloud/Dsa-java/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/as5297145-cloud/Dsa-java/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/as5297145-cloud/Dsa-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/as5297145-cloud/Dsa-java/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0410-split-array-largest-sum) |
@@ -241,6 +243,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/as5297145-cloud/Dsa-java/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/as5297145-cloud/Dsa-java/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/as5297145-cloud/Dsa-java/tree/master/0191-number-of-1-bits) |
 ## Recursion
