@@ -214,6 +214,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/as5297145-cloud/Dsa-java/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0796-rotate-string) |
 ## Stack
 |  |
 | ------- |
@@ -325,4 +326,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
