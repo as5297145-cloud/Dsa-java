@@ -179,6 +179,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/as5297145-cloud/Dsa-java/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/as5297145-cloud/Dsa-java/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/as5297145-cloud/Dsa-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -205,6 +206,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/as5297145-cloud/Dsa-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/as5297145-cloud/Dsa-java/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/as5297145-cloud/Dsa-java/tree/master/0125-valid-palindrome) |
@@ -272,6 +274,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/as5297145-cloud/Dsa-java/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0040-combination-sum-ii) |
@@ -318,4 +321,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
