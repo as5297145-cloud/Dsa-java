@@ -8,7 +8,7 @@ class Solution {
             list.add(new ArrayList<>());
             return list;
         }
-        if (n < 0) {
+        if (n < 0 || k<0) {
             return new ArrayList<>();
         }
         ArrayList<List<Integer>> list = new ArrayList<>();
