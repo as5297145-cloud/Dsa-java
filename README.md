@@ -34,6 +34,7 @@
 | [0162-find-peak-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/as5297145-cloud/Dsa-java/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/as5297145-cloud/Dsa-java/tree/master/0209-minimum-size-subarray-sum) |
+| [0216-combination-sum-iii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/as5297145-cloud/Dsa-java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0287-find-the-duplicate-number) |
@@ -281,6 +282,7 @@
 | [0078-subsets](https://github.com/as5297145-cloud/Dsa-java/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0216-combination-sum-iii) |
 | [1219-path-with-maximum-gold](https://github.com/as5297145-cloud/Dsa-java/tree/master/1219-path-with-maximum-gold) |
 ## Matrix
 |  |
