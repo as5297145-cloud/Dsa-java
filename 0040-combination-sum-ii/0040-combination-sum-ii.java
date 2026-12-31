@@ -17,6 +17,9 @@ class Solution {
             if(i > start && candidates[i] == candidates[i-1]){
                 continue;
             }
+            if(candidates[i] > target){
+                 break;
+            }
            List<List<Integer>> small = helper(candidates, target - candidates[i], i+1);
            for (List<Integer> combination : small) {
                 List<Integer> temp = new ArrayList<>(combination);
