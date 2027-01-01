@@ -14,11 +14,6 @@ class Solution {
             sum=sum*10+(rem);
             x=x/10;
         }
-        if(x<0){
-        return -sum;
-        }
-        else{
-            return sum;
-        }
+        return sum;
     }
 }
