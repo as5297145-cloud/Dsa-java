@@ -212,6 +212,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/as5297145-cloud/Dsa-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/as5297145-cloud/Dsa-java/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/as5297145-cloud/Dsa-java/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/as5297145-cloud/Dsa-java/tree/master/0079-word-search) |
@@ -225,6 +226,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/as5297145-cloud/Dsa-java/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -332,6 +334,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/as5297145-cloud/Dsa-java/tree/master/0022-generate-parentheses) |
 ## String Matching
 |  |
