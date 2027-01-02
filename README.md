@@ -105,6 +105,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/as5297145-cloud/Dsa-java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/as5297145-cloud/Dsa-java/tree/master/0645-set-mismatch) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/as5297145-cloud/Dsa-java/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/1796-second-largest-digit-in-a-string) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/as5297145-cloud/Dsa-java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Math
 |  |
@@ -223,6 +224,7 @@
 | [0541-reverse-string-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/as5297145-cloud/Dsa-java/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/0796-rotate-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/as5297145-cloud/Dsa-java/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
