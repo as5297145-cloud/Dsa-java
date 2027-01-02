@@ -11,7 +11,7 @@ class Solution {
                 else if(c-'0'==a){
                     continue;
                 }
-                else if(c-'0'<a && c-'0'>b){
+                else if(c-'0'>b){
                     b=c-'0';
                 }
             }
